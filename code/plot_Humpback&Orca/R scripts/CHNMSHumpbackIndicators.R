@@ -26,7 +26,7 @@ rm(list=ls())
 
 
 #Load in
-folder <- "X:\\Emma_Beretta\\SoundscapesWebsiteDev\\code\\plot_Humpback&Orca\\data\\CHNMS\\absence_formattedforplotting"
+folder <- "C:\\Users\\pam_user\\Desktop\\SoundscapesWebsiteDev\\code\\plot_Humpback&Orca\\data\\CHNMS\\absence_formattedforplotting"
 
 # Get all .xlsx files, skipping Excel's temp lock files (~$...)
 files <- list.files(folder, pattern = "\\.xlsx$", full.names = TRUE, recursive = TRUE)
