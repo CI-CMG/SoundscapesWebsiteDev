@@ -21,6 +21,7 @@ project:
     - content/np.qmd
     - content/nc.qmd
     - content/es.qmd
+    - content/or.qmd
 
 website: 
   page-navigation: true
@@ -83,6 +84,8 @@ website:
       - text: <b>West Coast Region</b>
       - href: content/oc.qmd
         text: Olympic Coast
+      - href: content/or.qmd
+        text: Oregon Coast
       - href: content/nc.qmd
         text: Humboldt Coast
       - href: content/cb.qmd
