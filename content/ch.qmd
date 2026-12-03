@@ -172,7 +172,7 @@ display(HTML(standardTextDict["CH diel fish fc"]))
 #| echo: false
 display(HTML(standardTextDict["humpback-whales-CH"]))
 
-display(HTML(gf.makeImage("plot_CHNMSHumpbackWhaleDetections.jpg", "humpback nrs13", altText= "")))
+display(HTML(gf.makeImage("plot_CHNMSHumpbackWhaleDetections.jpg", "humpback nrs13", 900, altText= "")))
 
 display(HTML(standardTextDict["CH humpback fc"]))
 
