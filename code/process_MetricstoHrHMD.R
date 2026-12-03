@@ -34,7 +34,7 @@ library(PAMmisc)
 # SET UP PARAMS ####
 rm(list=ls()) 
 DC = Sys.Date()
-site  = "ci04" 
+site  = "ch01" 
 site = tolower(site) 
 
 # #add for NRS
@@ -138,7 +138,7 @@ cat("CHECK: Read in data for: ",
   dysON1 = as.Date(sapply( strsplit(basename(mantaFiles), "_"), "[[", 5), format = "%Y%m%d")
   #dysON1 = character()
   #you may need to change the number of the segment where the date is getting taken from he file name below
-  dysON2 = as.Date(sapply( strsplit(basename(pypamFiles), "_"), "[[", 4), format = "%Y%m%d")
+  dysON2 = as.Date(sapply( strsplit(basename(pypamFiles), "_"), "[[", 3), format = "%Y%m%d")
   
   #For the SIO formatted netcdf files
   # dysON1 <- as.Date(
@@ -329,6 +329,11 @@ if (length(inFiles) > 0) {
       hmdData$software = "manta"
     } else {  
       hmdData$software = "pypam" }
+    
+    # if (site == "oc02"){
+    #   hmdData$deployment = 
+    # }
+   
     
     # remove platform column
     hmdData = hmdData[, setdiff(names(hmdData), "platform"), drop = FALSE]
